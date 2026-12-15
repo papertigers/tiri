@@ -2,6 +2,6 @@
 # opens a PR when a new stable comes out. rust-version in Cargo.toml is
 # the oldest Rust that builds tiri, and can stay behind this.
 [toolchain]
-channel = "1.100.0"
+channel = "1.100.1"
 profile = "minimal"
 components = ["clippy", "rustfmt"]
